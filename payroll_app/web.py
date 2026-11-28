@@ -720,7 +720,6 @@ PAGE = """
 {% endif %}
 
 {% if user %}
-<p class="footer-note">Payroll &amp; Attendance · DBMS Project</p>
 {% endif %}
 </div>
 </body>
